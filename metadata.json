@@ -1,0 +1,6 @@
+{
+  "name": "Blockforge Dungeons",
+  "description": "An isometric 3D voxel action RPG dungeon crawler with melee combos, ranged bow combat, loot chests, boss fights, and calibrated run grading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
